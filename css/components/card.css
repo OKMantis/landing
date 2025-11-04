@@ -1,0 +1,33 @@
+.card-group {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.card-trip {
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  width: 300px;
+  margin-bottom: 15px;
+}
+
+.card-trip>img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.card-trip .card-trip-info {
+  padding: 16px;
+}
+
+.card-trip h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.card-trip p {
+  opacity: 0.5;
+  margin: 10px 0;
+}
